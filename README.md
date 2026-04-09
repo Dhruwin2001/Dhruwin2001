@@ -13,6 +13,7 @@
 <a href="https://www.linkedin.com/in/dhruwin-sajnani"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;
 <a href="mailto:dhruwinsajnani22@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>&nbsp;
 <a href="https://github.com/Dhruwin2001"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://codebasics.io/portfolio/Dhruwin-Sajnani"><img src="https://img.shields.io/badge/Portfolio-0f3460?style=for-the-badge&logo=firefox&logoColor=white"/></a>
 
 <br/><br/>
 
@@ -152,9 +153,7 @@ Designed and deployed Power BI and Tableau dashboards used weekly by senior mana
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Dhruwin2001&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=533483&text_color=ffffff&border_radius=10&cache_seconds=1800" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhruwin2001&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=ffffff&border_radius=10&cache_seconds=1800" width="49%"/>
+<img src="https://streak-stats.demolab.com?user=Dhruwin2001&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=533483&currStreakLabel=00D4FF&border_radius=10" />
 
 </div>
 
